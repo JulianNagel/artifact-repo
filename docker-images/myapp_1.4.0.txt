@@ -1,0 +1,7 @@
+Docker-Image-Tag: myapp:1.4.0
+Typ: Docker-Image
+Zweck: Containerisierte Hauptanwendung für das Deployment
+Version: 1.4.0
+
+Hinweis: Das Image selbst liegt in einer Docker-Registry, nicht im Dateisystem.
+Diese Notiz verweist nur darauf.
