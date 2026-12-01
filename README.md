@@ -32,7 +32,7 @@ artifact-repo/
 | `utils-lib-0.9.0.tgz` | npm-Paket (Library) | Gemeinsame Hilfsfunktionen für mehrere Projekte | 0.9.0 | `libraries/` |
 | `payment-service-3.0.0.jar` | Java-Build (JAR) | Microservice für die Zahlungsabwicklung | 3.0.0 | `backend/releases/` |
 
-## Begründung (zwei Beispiele)
+## Begründung 
 
 - **`payment-service-3.0.0.jar` → `backend/releases/`:** Die Endung `.jar` zeigt einen Java-Build. Der Zweck ist ein serverseitiger Service. Typ und Zweck ergeben deshalb einen Backend-Release. Er liegt neben `backend-service-1.2.0.jar`, weil sich die Dateinamen unterscheiden.
 - **`myapp:1.4.0` → `docker-images/`:** Der Doppelpunkt mit Tag zeigt ein Docker-Image und keine Datei. Ein Image ist ein fertiges Deployment-Artefakt und gehört weder zum Backend- noch zum Frontend-Build. Darum liegt eine Notiz mit dem Tag im eigenen Ordner `docker-images/`. Das Image selbst würde in einer Registry liegen.
